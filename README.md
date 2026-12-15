@@ -1,48 +1,58 @@
 <div align="center">
 
-# 🐈‍⬛ Nishanthhhhhh
+<br>
 
-*curious like a cat · ships like a cron job*
+# Nishanth Konchada
 
-[🐾 portfolio](https://nishanthkonchada.dev) &nbsp;·&nbsp; [🐾 linkedin](https://www.linkedin.com/in/nishanth-konchada/)
+*I build things that make other things easier.*
+
+[Portfolio ↗](https://nishanthkonchada.dev) &nbsp;&nbsp; / &nbsp;&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/nishanth-konchada/)
+
+<br>
 
 </div>
 
-<br>
+### A little about me
 
-```console
-nishanth@home:~$ cat about.md
+I'm Nishanth, a Computer Science undergraduate at **Amrita Vishwa Vidyapeetham**, graduating in 2027.
 
-  🐱 CSE undergrad @ Amrita Vishwa Vidyapeetham ('27)
-  🐱 builds AI agents, MCP servers & full-stack products
-  🐱 naps rarely, deploys often
+I enjoy building full-stack products, AI agents, and MCP servers. Lately, I've been particularly interested in building software that works just as well for humans as it does for their agents.
 
-nishanth@home:~$ ls stack/
-
-  react/   typescript/   node/   mongodb/   flutter/   gcp/
-
-nishanth@home:~$ status
-
-  🧶 currently chasing the next shiny idea
-  🐟 fuelled by: late nights + one more commit
-
-nishanth@home:~$ meow
-  meow.
-```
+I tend to learn things by building something slightly beyond what I know.
 
 <br>
+
+### On my workbench
+
+**Atelier** — A local-first workspace for LaTeX résumés, with AI-powered tailoring, a personal knowledge base, and an MCP server.
+
+One design decision I particularly like: agents can suggest new facts about you, but those facts stay in a review inbox until you approve them.
+
+<br>
+
+### Technical toolkit
+
+**Languages**  
+`Python` `C++` `Go` `SQL` `JavaScript`
+
+**Web & Mobile**  
+`FastAPI` `React` `Flutter` `REST APIs` `HTML` `CSS`
+
+**AI & Data**  
+`Machine Learning` `Data Processing` `AI Agent Development` `Agentic AI`
+
+**Cloud & Infrastructure**  
+`AWS` `Microsoft Azure` `Google Cloud Platform` `Docker` `Linux` `Terraform`
+
+**Computer Science Fundamentals**  
+`Operating Systems` `Computer Networks` `DBMS` `OOP` `Data Structures`
+
+<br>
+
+---
 
 <div align="center">
 
-![React](https://img.shields.io/badge/React-111?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-111?style=flat-square&logo=typescript&logoColor=3178C6)
-![Node.js](https://img.shields.io/badge/Node.js-111?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![MongoDB](https://img.shields.io/badge/MongoDB-111?style=flat-square&logo=mongodb&logoColor=47A248)
-![Flutter](https://img.shields.io/badge/Flutter-111?style=flat-square&logo=flutter&logoColor=02569B)
-![GCP](https://img.shields.io/badge/GCP-111?style=flat-square&logo=googlecloud&logoColor=4285F4)
-
-<br>
-
-*🐾 always lands on its feet, even on Friday deploys 🐾*
+<sub>Curious by default. Shipping by habit.</sub>
 
 </div>
