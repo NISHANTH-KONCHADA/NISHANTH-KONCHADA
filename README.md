@@ -2,7 +2,7 @@
 
 <br>
 
-# Nishanth Konchada
+# Nishanth K
 
 *I build things that make other things easier.*
 
