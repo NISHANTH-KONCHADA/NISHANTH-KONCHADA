@@ -28,6 +28,8 @@ I tend to learn things by building something slightly beyond what I know.
 
 One design decision I particularly like: agents can suggest new facts about you, but those facts stay in a review inbox until you approve them.
 
+check it outtt: [Atelier ↗]([https://www.linkedin.com/in/nishanth-konchada/](https://atelier.hyprdots.workers.dev/))
+
 <br>
 
 ### Technical toolkit
