@@ -10,7 +10,7 @@ Software that works for people, and for their agents.
  
 ## now
  
-**[Atelier](https://atelier.hyprdots.workers.dev/)**, a local-first workspace for LaTeX résumés.<br>
+**[Atelier](https://atelier.nkbuilds.live/)**, a local-first workspace for LaTeX résumés.<br>
 AI tailoring, a personal knowledge base, an MCP server.
  
 > Agents can suggest facts about you.<br>
